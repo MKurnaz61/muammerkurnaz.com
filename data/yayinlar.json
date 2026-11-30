@@ -2,6 +2,19 @@
   "articles": [
     {
       "accepted": true,
+      "authors": "Kurnaz M",
+      "topic": "bio",
+      "venue": "Go to journal home page - Zoologischer Anzeiger Zoologischer Anzeiger",
+      "scopus": "Q2",
+      "esci": false,
+      "pdf_open": false,
+      "title": "Distribution and biogeography of the genus Dolichophis in the Palearctic region under climate change scenarios",
+      "wos": "Q2",
+      "year": "2026",
+      "doi": "10.1016/j.jcz.2026.11.013"
+    },
+    {
+      "accepted": true,
       "authors": "Kurnaz M, Şahin MK",
       "topic": "bio",
       "venue": "Turkish Journal of Zoology",
