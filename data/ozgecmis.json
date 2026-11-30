@@ -118,7 +118,7 @@
     },
     {
       "journal": "Ecology and Evolution",
-      "count": 2
+      "count": 3
     },
     {
       "journal": "Frontiers in Amphibians and Reptiles",
@@ -158,7 +158,7 @@
     },
     {
       "journal": "Environmental Toxicology and Ecology",
-      "count": 1
+      "count": 2
     },
     {
       "journal": "Food Bioscience",
@@ -223,6 +223,10 @@
     {
       "count": 2,
       "journal": "Frontiers in Endocrinology"
+    },
+    {
+      "count": 1,
+      "journal": "Biology and Life Sciences Forum"
     }
   ]
 }
